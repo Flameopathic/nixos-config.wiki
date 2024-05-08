@@ -1,0 +1,1 @@
+welcome to my nixos-config wiki. it will contain the problems i had and their solutions implemented in my configuration. this is mostly documentation for myself, but I hope that someone finds it useful in the future.
